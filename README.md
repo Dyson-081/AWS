@@ -1,4 +1,6 @@
 # AWS
+ AWS證照
+ <img width="1901" height="897" alt="image" src="https://github.com/user-attachments/assets/29bb0f2c-fdbe-4f45-ade4-6a19fbf6b6ab" />
  Module 7
 <img width="1919" height="1078" alt="image" src="https://github.com/user-attachments/assets/d3776bda-be73-43fa-8712-6a294b4adc20" />
  Lab6 - Amazon Lex - Create a chatbot
